@@ -1,1 +1,2 @@
-<img width="1259" alt="CardsDBSchema" src="https://user-images.githubusercontent.com/107891735/220195392-785025ea-6d80-4b1a-9967-be54e096b4fb.png">
+
+![schema](https://user-images.githubusercontent.com/107891735/220212744-0d91c66a-9c8d-4ee8-b612-fabe5992b6a3.png)
