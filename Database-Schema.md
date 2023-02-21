@@ -1,2 +1,2 @@
 
-![schema](https://user-images.githubusercontent.com/107891735/220212744-0d91c66a-9c8d-4ee8-b612-fabe5992b6a3.png)
+<img width="1419" alt="FinalSchema" src="https://user-images.githubusercontent.com/107891735/220221287-7e815c98-259e-4ea8-8e1b-d6f0bdbf43e8.png">
