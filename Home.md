@@ -4,6 +4,6 @@
 
 + [Feature List](feature-list)
 + [Schema](schema)
-+ [User Stories] (user-stories)
++ [User Stories](user-stories)
 + [Sample State](sample-state)
-+ [Wireframes] (wireframe)
++ [Wireframes](wireframe)
