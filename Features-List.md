@@ -17,15 +17,14 @@ earthBnB, a airbnb clone, is a consumer application designed for users to be abl
   + Logged in users can edit decks they made
   + Logged in users can delete decks that they made
 
-### 4. Reviews (11/17/2022, 2 days)
-  + Logged in users can leave a review for a spots
-  + The review average is displayed for each spot
-  + Can see the images of the reviews
+### 4. Print 
+  + Logged in users can print cards or decks
+  + Logged in user can see a history of what they have printed
+  + Printing is actually done via native browsers print functionality
 
-### 5. Dashboard and Profile (11/19/2022, 1 day)
-  + Users have a private dashboard upon logging in
-  + Users have a public profile of their owned spots
-  + Can search through spots using parameters (pagination)
+### 5. Favorites
+  + Logged in users can see cards/decks they have liked
+  + Logged in users can like cards or decks
+  + Logged in users can unlike cards or decks they have already liked
 
 
-### 7. Production README (11/20/2022, 0.5 days)
