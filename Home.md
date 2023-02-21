@@ -1,6 +1,6 @@
-## Welcome to the CardsForHumans wiki!
+# Welcome to the CardsForHumans wiki!
 
-# Here are some of the basic Docs:
+## Here are some of the basic Docs:
 
 + [Feature List](feature-list)
 + [Schema](schema)
